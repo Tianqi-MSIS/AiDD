@@ -1,0 +1,2 @@
+# Python packages for AiDD course material.
+# Empty for Session 1 — populated as later sessions introduce new tools.
